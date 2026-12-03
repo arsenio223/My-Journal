@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Educational Tour · My Journal</title>
+  <meta name="description" content="Documenting my educational tour through Davao City — Jairosoft, PLDT Vitro, PSSO, and Central 911." />
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="fetch" crossorigin href="https://assets.uberdesigner.ai/portale/desert.webp" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" data-visible="false"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav" data-theme="light" data-intro="nav">
+    <a href="#" class="nav-logo" aria-label="Home" data-scroll="#top"></a>
+
+    <nav class="nav-links">
+      <a href="#" class="nav-link active" data-scroll="#top"><span>Home</span><i class="bar"></i></a>
+      <a href="#" class="nav-link" data-scroll="#journal"><span>Companies</span></a>
+      <a href="#" class="nav-link" data-scroll="#galleryAnchor"><span>Gallery</span></a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="#" class="account" data-scroll="#top">
+        <span class="account-icon"></span>
+        <span class="trim trim-1-2">Profile</span>
+      </a>
+      <a href="#" class="cta" data-scroll="#journal"><span class="trim trim-1-2">View Tour</span></a>
+    </div>
+  </header>
+
+  <!-- ============ PINNED MAIN ============ -->
+  <div id="pin-wrap">
+    <main id="main">
+
+      <!-- PRELOADER -->
+      <div class="preloader" id="preloader">
+        <div class="preloader-mark" id="preloaderMark"></div>
+        <div class="preloader-counter"><span id="counter">00</span>%</div>
+      </div>
+
+      <!-- MEDIA -->
+      <div class="media" id="media">
+        <div class="photo" id="photoBox">
+          <img id="desertImg" alt="" draggable="false" />
+        </div>
+      </div>
+
+      <!-- HERO COPY -->
+      <div class="hero" id="hero">
+        <div class="hero-top">
+         
+          <h1 class="title" aria-label="Arsenio IV T. Manuel" data-intro="title">
+            <span class="line" aria-hidden="true"><span data-words="Arsenio IV">Arsenio IV</span></span>
+            <span class="line" aria-hidden="true"><span data-words="T. Manuel">T.  Manuel</span></span>
+          </h1>
+        </div>
+
+        <!-- FLOATING PROFILE PICTURE -->
+        <div class="profile-wrap" data-intro="profile">
+          <img src="images/profile.png" alt="Arsenio IV T. Manuel" class="profile-img" />
+        </div>
+
+        <div class="hero-buttons" data-intro="buttons">
+          <a href="#" class="btn-primary" data-scroll="#journal"><span class="trim trim-1-2">See Companies</span></a>
+          <a href="#" class="btn-ghost" data-scroll="#galleryAnchor"><span class="trim trim-1-2">View Gallery</span></a>
+        </div>
+
+        <p class="lead" data-intro="lead">
+          Documenting my educational tour through Davao City. Exploring software
+          development, data centers, and public safety operations.
+        </p>
+      </div>
+
+      <!-- PORTAL OVERLAY -->
+      <div class="over" id="over">
+        <div class="portal-plane" id="portalPlane">
+          <div class="portal-fill" id="portalFill"></div>
+          <div class="portal-rim" id="portalRim">
+            <div class="rim-brand">
+              <div class="rim-logo-icon"></div>
+              <span class="rim-text">JOURNAL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ============ JOURNAL (EDITORIAL) ============ -->
+  <section class="journal" id="journal">
+    <div class="entries-grid" id="galleryAnchor">
+      
+      <!-- 1. JAIROSOFT -->
+      <article class="entry-card">
+        <div class="entry-content">
+          
+          <h2 class="entry-title">JAIROSOFT, INC.</h2>
+          <p class="entry-text">
+            We toured Jairosoft, Inc.'s workplace and learned how their employees integrate technology into daily tasks. A key takeaway was learning how to use Artificial Intelligence (AI) responsibly—treating it as a tool to assist us, not replace our own knowledge and skills. They also emphasized the importance of self-studying to adapt to modern technology and shared their TESDA training and internship opportunities.
+          </p>
+          
+        </div>
+        <div class="entry-visual">
+          <img src="images/jairo-1.jpg" alt="Jairosoft 1" class="main-img" onerror="handleImgError(this)" />
+          <img src="images/jairo-2.jpg" alt="Jairosoft 2" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/jairo-3.jpg" alt="Jairosoft 3" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/jairo-4.jpg" alt="Jairosoft 4" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/jairo-5.jpg" alt="Jairosoft 5" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/jairo-6.jpg" alt="Jairosoft 6" class="hidden-gal" onerror="handleImgError(this)" />
+        </div>
+      </article>
+
+      <!-- 2. PLDT VITRO -->
+      <article class="entry-card">
+        <div class="entry-content">
+          
+          <h2 class="entry-title">PLDT VITRO, INC.</h2>
+          <p class="entry-text">
+            We learned about the evolution of internet connectivity (4G to 5G) and the complex equipment required to maintain it, including routers and the difference between an AVR and a UPS. I was amazed by the extreme security measures in place—featuring six to seven layers of security before entering restricted areas. This visit gave me a deeper appreciation for the massive technical work and infrastructure required to keep our internet running smoothly.
+          </p>
+          
+        </div>
+        <div class="entry-visual">
+          <img src="images/pldt-1.jpg" alt="PLDT 1" class="main-img" onerror="handleImgError(this)" />
+          <img src="images/pldt-2.jpg" alt="PLDT 2" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/pldt-3.jpg" alt="PLDT 3" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/pldt-4.jpg" alt="PLDT 4" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/pldt-5.jpg" alt="PLDT 5" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/pldt-6.jpg" alt="PLDT 6" class="hidden-gal" onerror="handleImgError(this)" />
+        </div>
+      </article>
+
+      <!-- 3. PSSO -->
+      <article class="entry-card">
+        <div class="entry-content">
+          
+          <h2 class="entry-title">Public Safety and Security Office</h2>
+          <p class="entry-text">
+            We had an orientation on how PSSO monitors Davao City 24/7 through an extensive network of CCTV cameras. Before this visit, I didn't realize an office was dedicated to this. I learned that technology isn't just for entertainment—it's a vital tool for observing public areas and responding to incidents to keep people safe. It gave me a deep appreciation for the people working behind the scenes to protect our city.
+          </p>
+          
+        </div>
+        <div class="entry-visual">
+          <img src="images/psso-1.jpg" alt="PSSO 1" class="main-img" onerror="handleImgError(this)" />
+          <img src="images/psso-2.jpg" alt="PSSO 2" class="hidden-gal" onerror="handleImgError(this)" />
+        </div>
+      </article>
+
+      <!-- 4. CENTRAL 911 -->
+      <article class="entry-card">
+        <div class="entry-content">
+          
+          <h2 class="entry-title">Central Communication and Emergency Response Center</h2>
+          <p class="entry-text">
+            We visited the Davao City Central Communication and Emergency Response Center and learned how they respond to emergencies like fires and accidents. I was amazed by their dedication to helping people during dangerous situations. They taught us the importance of staying calm, being alert, and knowing what to do during disasters. This visit taught me the value of teamwork, responsibility, and preparedness—and that a willingness to serve others is a meaningful skill on its own.
+          </p>
+         
+        </div>
+        <div class="entry-visual">
+          <img src="images/emergency-1.jpg" alt="Emergency 1" class="main-img" onerror="handleImgError(this)" />
+          <img src="images/emergency-2.jpg" alt="Emergency 2" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/emergency-3.jpg" alt="Emergency 3" class="hidden-gal" onerror="handleImgError(this)" />
+          <img src="images/emergency-4.jpg" alt="Emergency 4" class="hidden-gal" onerror="handleImgError(this)" />
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ FILMSTRIP REEL (POPUP) ============ -->
+  <div id="reel-lightbox" class="reel-lightbox">
+    <div class="reel-backdrop"></div>
+    
+    <div class="reel-wrapper">
+      <!-- Close button sits comfortably inside the glass window -->
+      <div class="reel-close">&times;</div>
+
+     
+      
+      <div class="filmstrip">
+        <div class="track-container">
+          <div class="reel-track" id="reelTrack"></div>
+          <div class="vignette"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
